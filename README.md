@@ -59,6 +59,12 @@ npm run test:extended
 | `src/index.html`、`src/style.css`、`src/ui.js` | 界面与本地保存 |
 | `tests/` | 数据、求解、装备规则与伤害回归测试 |
 
+## 项目贡献者
+
+- **[Codex 小龙](https://github.com/codex)（OpenAI Codex）** 负责配装器的界面设计、程序开发与测试，包括自动配装、伤害计算和自录装备校验。
+- **[Stel1aNpr27](https://github.com/Stel1aNpr27)** 发起项目，整理猎人们的需求，负责验收与发布。
+- 感谢参与试用的猎人们提供配装案例、实战反馈和改进建议。
+
 ## 致谢与许可
 
 非官方玩家工具，与 CAPCOM 无隶属关系。游戏名称、商标及相关游戏内容归相应权利人所有。
