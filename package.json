@@ -1,0 +1,13 @@
+{
+  "name": "mh-wilds-build-planner",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "python build.py",
+    "test": "node tests/verify.cjs && node tests/testLegal.cjs && node tests/testArt.cjs && node tests/testFrenzy.cjs && node tests/refs-test.cjs",
+    "test:extended": "node tests/testCharm.cjs && node tests/min.cjs && node tests/minAll.cjs"
+  },
+  "dependencies": {
+    "highs": "1.16.1"
+  }
+}
